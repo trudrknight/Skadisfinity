@@ -13,6 +13,7 @@ Primary site: https://skadisfinitylayout.com/
 - Supports Default and AU3D print profiles.
 - Uses the AU3D profile to calculate board pieces in 20mm AU3D table increments when that reduces trim, then displays chart-style Skadis hole counts such as 11 x 11 for a 240mm x 240mm board.
 - Helps Skadis builders create uniform, repeatable, modular 3D printed organization systems.
+- Provides original Skadis layout planning guidance, print-profile explanations, privacy information, project background, and contact information for users and search crawlers.
 
 ## Important Terms
 
@@ -35,8 +36,18 @@ Skadisfinity was born to create uniformity amongst Skadis builders.
 ## Clean Markdown Mirrors
 
 - https://skadisfinitylayout.com/markdown/skadisfinity.md
+- https://skadisfinitylayout.com/markdown/guide.md
 - https://skadisfinitylayout.com/markdown/print-profiles.md
 - https://skadisfinitylayout.com/markdown/attribution.md
+
+## Human Readable Site Pages
+
+- https://skadisfinitylayout.com/
+- https://skadisfinitylayout.com/guide
+- https://skadisfinitylayout.com/print-profiles
+- https://skadisfinitylayout.com/about
+- https://skadisfinitylayout.com/privacy
+- https://skadisfinitylayout.com/contact
 
 ## Machine Readable Resources
 

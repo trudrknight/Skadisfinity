@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Github, FileText } from "lucide-react";
 
@@ -10,6 +11,23 @@ const Footer = () => {
         <p className="text-gray-300 mb-8">
           An open-source project to help you design custom Skadisfinity layouts.
         </p>
+        <nav className="mb-8 flex flex-wrap justify-center gap-4 text-sm text-gray-300">
+          <Link className="hover:text-white" to="/guide">
+            Guide
+          </Link>
+          <Link className="hover:text-white" to="/print-profiles">
+            Print Profiles
+          </Link>
+          <Link className="hover:text-white" to="/about">
+            About
+          </Link>
+          <Link className="hover:text-white" to="/privacy">
+            Privacy
+          </Link>
+          <Link className="hover:text-white" to="/contact">
+            Contact
+          </Link>
+        </nav>
         <div className="flex flex-col sm:flex-row justify-center sm:space-x-4 space-y-4 sm:space-y-0 mb-8">
           <Button
             variant="secondary"

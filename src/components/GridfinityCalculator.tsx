@@ -139,7 +139,7 @@ const GridfinityCalculator: React.FC = () => {
                 useMm={settings.useMm}
                 printProfile={settings.printProfile}
               />
-              <AdSlot />
+              {import.meta.env.VITE_ADSENSE_SLOT && <AdSlot />}
             </>
           )}
         </>
