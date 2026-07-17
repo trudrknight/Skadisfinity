@@ -20,8 +20,8 @@ const HowItWorks = () => {
     },
     {
       step: 4,
-      title: "Export for Printing",
-      description: "Get your design ready for 3D printing",
+      title: "Print With Confidence",
+      description: "Use the board sizes and trim notes to prepare your print files",
     },
   ];
 
